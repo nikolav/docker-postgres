@@ -1,6 +1,6 @@
 services:
   db:
-    image: 0imbn7v6rkw/db-postgres
+    image: 0imbn7v6rkw/pg19
     
     build:
       context: .
