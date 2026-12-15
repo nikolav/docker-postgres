@@ -1,11 +1,7 @@
 services:
   db:
-    image: 0imbn7v6rkw/pg19
+    image: postgres:18-alpine
     
-    build:
-      context: .
-      dockerfile: Dockerfile
-
     container_name: pg
 
     restart: unless-stopped
